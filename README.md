@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/svg/Lumunia-1-brand.svg" alt="Lumunia Ai" width="100%"/>
+<img src="images/svg/lumunia-brand.svg" alt="Lumunia Ai" width="100%"/>
 
 <!-- Animated typing text -->
 <a href="https://git.io/typing-svg">
@@ -39,7 +39,7 @@
 My first Lumunia Ai build: a clean login page with a purple brand identity, a dark/light theme and live email validation. Built with **HTML, CSS and vanilla JavaScript**.
 
 <p align="center">
-  <img src="images/svg/Lumunia-1-brand.svg" width="32%" alt="Lumunia Ai brand panel"/>
+  <img src="images/svg/lumunia-brand.svg" width="32%" alt="Lumunia Ai brand panel"/>
   <img src="images/svg/Lumunia-2-automate.svg" width="32%" alt="Lumunia Ai automate panel"/>
   <img src="images/svg/Lumunia-3-create.svg" width="32%" alt="Lumunia Ai create panel"/>
 </p>
