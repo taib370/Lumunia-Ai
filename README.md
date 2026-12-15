@@ -39,9 +39,9 @@
 My first Nova Ai build: a clean login page with a purple brand identity, a dark/light theme and live email validation. Built with **HTML, CSS and vanilla JavaScript**.
 
 <p align="center">
-  <img src="images/svg/nova-1-brand.png" width="32%" alt="Nova Ai brand panel"/>
-  <img src="images/svg/nova-2-automate.png" width="32%" alt="Nova Ai automate panel"/>
-  <img src="images/svg/nova-3-create.png" width="32%" alt="Nova Ai create panel"/>
+  <img src="images/svg/nova-1-brand.svg" width="32%" alt="Nova Ai brand panel"/>
+  <img src="images/svg/nova-2-automate.svg" width="32%" alt="Nova Ai automate panel"/>
+  <img src="images/svg/nova-3-create.svg" width="32%" alt="Nova Ai create panel"/>
 </p>
 
 **Current features**
