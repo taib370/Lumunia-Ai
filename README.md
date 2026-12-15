@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/svg/nova-1-banner.svg" alt="Nova Ai" width="100%"/>
+<img src="images/svg/nova-1-brand.svg" alt="Nova Ai" width="100%"/>
 
 <!-- Animated typing text -->
 <a href="https://git.io/typing-svg">
