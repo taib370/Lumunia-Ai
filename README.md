@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/nova 1 banner.svg" alt="Nova Ai" width="100%"/>
+<img src="images/svg/nova-1-banner.svg" alt="Nova Ai" width="100%"/>
 
 <!-- Animated typing text -->
 <a href="https://git.io/typing-svg">
@@ -39,9 +39,9 @@
 My first Nova Ai build: a clean login page with a purple brand identity, a dark/light theme and live email validation. Built with **HTML, CSS and vanilla JavaScript**.
 
 <p align="center">
-  <img src="images/nova-1-brand.png" width="32%" alt="Nova Ai brand panel"/>
-  <img src="images/nova-2-automate.png" width="32%" alt="Nova Ai automate panel"/>
-  <img src="images/nova-3-create.png" width="32%" alt="Nova Ai create panel"/>
+  <img src="images/svg/nova-1-brand.png" width="32%" alt="Nova Ai brand panel"/>
+  <img src="images/svg/nova-2-automate.png" width="32%" alt="Nova Ai automate panel"/>
+  <img src="images/svg/nova-3-create.png" width="32%" alt="Nova Ai create panel"/>
 </p>
 
 **Current features**
