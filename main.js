@@ -34,11 +34,11 @@ function item1(){
 }
 function item2(){
     cadr.style.transition = "0.60s"
-    cadr.style.backgroundImage = "url(images/svg/nova-2-automate.svg)"
+    cadr.style.backgroundImage = "url(images/svg/Lumunia-2-automate.svg)"
 }
 function item3(){
     cadr.style.transition = "0.60s"
-    cadr.style.backgroundImage = "url(images/svg/nova-3-create.svg)"
+    cadr.style.backgroundImage = "url(images/svg/Lumunia-3-create.svg)"
 }
 
 function dark(){
