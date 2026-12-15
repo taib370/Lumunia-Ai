@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova|Ai</title>
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 90dvh;
+        transition: 0.15s ease 0.15s;
+        }
+        form{
+            background-color: white;
+            padding: 50px;
+            display: grid;
+            margin-right: 350px;
+            border-radius: 50px;
+            transition: 0.15s ease 0.15s;
+
+        }
+        .cadr{
+            width: 500px;
+            height: 600px;
+            padding: 5px;
+            background-image: url(images/svg/nova-ai-panels.svg);
+            border-radius: 20px;
+            animation-name: cadrimg;
+            animation-duration: 6s;
+            animation-fill-mode: forwards;
+            animation-delay: 2s;
+            box-shadow: 0px 10px 30px black;
+        }
+        span{
+            text-align: center;
+        }
+        button{
+            padding: 20px;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-weight: bold;
+            outline: none;
+            border: none;
+            border-radius: 15px;
+            font-size: 90%;
+            color: black;
+            cursor: pointer;
+            transition: 0.15s ;
+        }
+        input{
+            padding: 20px;
+            outline: #056eed;
+            background: gainsboro;
+            border: none;
+            border-radius: 10px;
+        }
+        .logo{
+            width: 200px;
+            justify-self: center;
+            margin-bottom: 10px;
+        }
+        .google, .apple{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .icon{
+            width: 20px;
+            height: 20px;
+        }
+        .google:hover{
+            background: grey;
+        }
+        .apple:hover{
+            background: grey;
+        }
+        .continue{
+            background: black;
+            text-align: center;
+            color: white;
+            font-weight: bolder;
+            padding: 25px;
+            outline: none;
+            border: none;
+            border-radius: 15px;
+            font-size: 100%;
+            cursor: pointer;
+
+        }
+        a:hover{
+            color: grey;
+        }
+        .label1{
+            color: red;
+            text-align: center;
+            transition: 0.15s ;
+            display: none;
+        }
+        .label2{
+            color: red;
+            text-align: center;
+            transition: 0.15s ;
+            display: none;
+
+        }
+        .parent{
+            display: block;
+            gap: 10px;
+            background: gainsboro;
+            margin-left: 30px;
+            width: 50px;
+            height: 237px;
+            padding: 5px;
+            border-radius: 30px;
+            justify-items: center;
+            align-content: center;
+        }
+        .item1,.item2,.item3{
+            width: 40px;
+            height: 40px;
+            padding: 3px;
+            background: ghostwhite;
+            border-radius: 50%;
+            text-align: center;
+            justify-items: center;
+            align-content: center;
+            cursor: pointer;
+            transition: 0.15s ease 0.15s;
+        }
+        .item1{
+            margin-bottom: 50px;
+            text-align: center;
+            justify-items: center;
+            align-content: center;
+            transition: 0.15s ease 0.15s;
+        }
+        .item2{
+            margin-bottom: 50px;
+            text-align: center;
+            justify-items: center;
+            align-content: center;
+            transition: 0.15s ease 0.15s;
+        }
+        .item3{
+            margin-bottom: 50px;
+            text-align: center;
+            justify-items: center;
+            align-content: center;
+        }
+        #item1:hover{
+            background-color: gray;
+        }
+        .inpt:focus{
+            outline: #056eed;
+            outline-offset: 2px;
+        }
+        #sun, #moon{
+            display: inline;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+        .theme{
+            display: flex;
+            gap: 2px;                      /* the line between sun and moon */
+            width: fit-content;
+            justify-self: center;
+            background: black;             /* color of that line */
+            border: 2px solid black;
+            border-radius: 15px;
+            overflow: hidden;
+            padding: 0;
+            transition: 0.15s;
+        }
+        .light, .dark{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 24px;
+            cursor: pointer;
+        }
+        .light{
+            background: white;
+        }
+        .dark{
+            background: black;
+        }
+        #sun, #moon{
+            width: 28px;
+            height: 28px;
+            display: block;
+        }
+</style>
+<body>
+    <form id="form" onsubmit="event.preventDefault(); continueEmail()">
+        <img class="logo" src="images/svg/nova-ai-logo-transparent.svg" alt="Nova Ai">
+        <button type="button" class="google" onclick="google()"id="btn"><img class="icon" src="images/svg/google.svg" alt="">login with google</button>
+        <br>
+        <label class="label1" id="label1">Not available</label>
+        <br>
+        <button type="button" class="apple" onclick="apple()" id="btn2"><img class="icon" id="icon" src="images/svg/apple.svg" alt="">login with apple</button>
+        <br>
+        <label class="label2" id="label2">Not available</label>
+        <br>
+        <span>OU</span>
+        <br><br>
+        <input type="email" placeholder="enter your email address" class="inpt" oninput="checkEmail()">
+        <label class="label2" id="label3">Enter a valid email address</label>
+        <br>
+        <button class="continue">Continue with email</button>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. <br><a href="#">politics</a></p>
+        <div class="theme">
+            <div class="light" onclick="light()"><img src="images/svg/sun (1).svg" alt="#" id="sun"></div>
+            <div class="dark" onclick="dark()"><img src="images/svg/moon (1).svg" alt="#" id="moon"></div>
+        </div>
+    </form>
+    <div class="cadr" id="cadr"></div>
+    <br><br>
+    <div class="parent">
+        <div class="item1" id="item1" onclick="item1()">1</div>
+        <div class="item2" id="item2" onclick="item2()">2</div>
+        <div class="item3" id="item3" onclick="item3()">3</div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
