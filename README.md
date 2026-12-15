@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/svg/nova-1-brand.svg" alt="Nova Ai" width="100%"/>
+<img src="images/svg/Lumunia-1-brand.svg" alt="Lumunia Ai" width="100%"/>
 
 <!-- Animated typing text -->
 <a href="https://git.io/typing-svg">
@@ -19,7 +19,7 @@
 
 ## ⚡ About Me
 
-- 🔭 Building **Nova Ai**: tools, automation and systems
+- 🔭 Building **Lumunia Ai**: tools, automation and systems
 - 🌱 Currently learning: **Python, JavaScript, web dev**
 - 🛠️ Into: **Android customization, game servers (Minecraft), cloud hosting**
 - 🤖 Exploring: **AI tools and automation bots**
@@ -34,22 +34,22 @@
 
 ## 🚀 Projects
 
-### 🟣 Nova Ai: Login Page `beta`
+### 🟣 Lumunia Ai: Login Page `beta`
 
-My first Nova Ai build: a clean login page with a purple brand identity, a dark/light theme and live email validation. Built with **HTML, CSS and vanilla JavaScript**.
+My first Lumunia Ai build: a clean login page with a purple brand identity, a dark/light theme and live email validation. Built with **HTML, CSS and vanilla JavaScript**.
 
 <p align="center">
-  <img src="images/svg/nova-1-brand.svg" width="32%" alt="Nova Ai brand panel"/>
-  <img src="images/svg/nova-2-automate.svg" width="32%" alt="Nova Ai automate panel"/>
-  <img src="images/svg/nova-3-create.svg" width="32%" alt="Nova Ai create panel"/>
+  <img src="images/svg/Lumunia-1-brand.svg" width="32%" alt="Lumunia Ai brand panel"/>
+  <img src="images/svg/Lumunia-2-automate.svg" width="32%" alt="Lumunia Ai automate panel"/>
+  <img src="images/svg/Lumunia-3-create.svg" width="32%" alt="Lumunia Ai create panel"/>
 </p>
 
 **Current features**
 
-- ✅ Nova Ai logo and a purple brand style (hexagon + triangle)
+- ✅ Lumunia Ai logo and a purple brand style (hexagon + triangle)
 - ✅ Google and Apple buttons with icons (show "Not available" for now)
 - ✅ Email field with live validation: the **Continue** button stays disabled until a real email shape is typed (`name@domain.com`), and a red message shows when it is wrong
-- ✅ Dark / Light theme switch (sun | moon) with a custom Nova purple dark palette
+- ✅ Dark / Light theme switch (sun | moon) with a custom Lumunia purple dark palette
 - ✅ Image side with 3 switchable panels: **Brand**, **Automate**, **Create**
 - ✅ Enter key works as well as the Continue button
 
@@ -63,7 +63,7 @@ My first Nova Ai build: a clean login page with a purple brand identity, a dark/
 
 | Project | What it is | Status |
 |---|---|---|
-| **Nova Ai** | Login page + brand identity | 🟣 In beta |
+| **Lumunia Ai** | Login page + brand identity | 🟣 In beta |
 | _Your next build_ | _Add it here_ | 🧪 Idea |
 
 ## 📊 GitHub Stats
