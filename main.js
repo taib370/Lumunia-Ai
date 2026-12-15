@@ -30,7 +30,7 @@ function apple(){
 
 function item1(){
     cadr.style.transition = "0.60s"
-    cadr.style.backgroundImage = "url(images/svg/nova-1-brand.svg)"
+    cadr.style.backgroundImage = "url(images/svg/lumunia-brand.svg)"
 }
 function item2(){
     cadr.style.transition = "0.60s"
