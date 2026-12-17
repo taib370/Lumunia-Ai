@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/svg/lumunia-brand.svg" alt="Lumunia Ai" width="100%"/>
+<img src="images/svg/lumunia-host-banner.svg" alt="Lumunia Host" width="100%"/>
 
 <!-- Animated typing text -->
 <a href="https://git.io/typing-svg">
@@ -19,7 +19,7 @@
 
 ## ⚡ About Me
 
-- 🔭 Building **Lumunia Ai**: tools, automation and systems
+- 🔭 Building **Lumunia Host**: a Minecraft server launcher
 - 🌱 Currently learning: **Python, JavaScript, web dev**
 - 🛠️ Into: **Android customization, game servers (Minecraft), cloud hosting**
 - 🤖 Exploring: **AI tools and automation bots**
@@ -34,38 +34,37 @@
 
 ## 🚀 Projects
 
-### 🟣 Lumunia Ai: Login Page `beta`
+### 🟣 Lumunia Host: Minecraft server launcher `coming soon`
 
-My first Lumunia Ai build: a clean login page with a purple brand identity, a dark/light theme and live email validation. Built with **HTML, CSS and vanilla JavaScript**.
+Lumunia Host lets you create, launch and share your own Minecraft server without touching a terminal. The first parts are built: a login page and a homepage with plans. Built with **HTML, CSS and vanilla JavaScript**.
 
 <p align="center">
-  <img src="images/svg/lumunia-brand.svg" width="32%" alt="Lumunia Ai brand panel"/>
-  <img src="images/svg/Lumunia-2-automate.svg" width="32%" alt="Lumunia Ai automate panel"/>
-  <img src="images/svg/Lumunia-3-create.svg" width="32%" alt="Lumunia Ai create panel"/>
+  <img src="images/svg/lumunia-host-1-brand.svg" width="32%" alt="Lumunia Host brand panel"/>
+  <img src="images/svg/lumunia-host-2-servers.svg" width="32%" alt="Lumunia Host servers panel"/>
+  <img src="images/svg/lumunia-host-3-launch.svg" width="32%" alt="Lumunia Host launch panel"/>
 </p>
 
 **Current features**
 
-- ✅ Lumunia Ai logo and a purple brand style (hexagon + triangle)
-- ✅ Google and Apple buttons with icons (show "Not available" for now)
-- ✅ Email field with live validation: the **Continue** button stays disabled until a real email shape is typed (`name@domain.com`), and a red message shows when it is wrong
-- ✅ Dark / Light theme switch (sun | moon) with a custom Lumunia purple dark palette
-- ✅ Image side with 3 switchable panels: **Brand**, **Automate**, **Create**
-- ✅ Enter key works as well as the Continue button
-- ✅ Responsive on every screen: tablets show the image under the form, phones show only the form (no image preview)
-- ✅ After a valid email you are sent to `homepage.html`
+- ✅ Login page with live email validation: the **Continue** button stays disabled until a real email shape is typed, and a red message shows when it is wrong
+- ✅ Google and Apple buttons (show "Not available" for now)
+- ✅ Dark / Light theme switch with a custom Lumunia purple dark palette
+- ✅ Responsive on every screen: phones show only the form (no image preview)
+- ✅ Homepage with Free, Plus and Max plans (everything marked "Coming soon")
+- ✅ **For Pentad user** button: Pentad users paste their code to get 1 month of Plus (demo mode for now)
 
 **Roadmap**
 
-- [ ] Remember the chosen theme (localStorage)
+- [ ] Create and launch a real Minecraft server
+- [ ] Check Pentad codes on a server
+- [ ] Prices for Plus and Max
 - [ ] Real email login with a confirmation email
 - [ ] Working Google and Apple login
-- [x] Mobile layout (responsive)
-- [ ] Switch panels automatically with a slideshow
+- [ ] Remember the chosen theme (localStorage)
 
 | Project | What it is | Status |
 |---|---|---|
-| **Lumunia Ai** | Login page + brand identity | 🟣 In beta |
+| **Lumunia Host** | Minecraft server launcher | 🟣 Coming soon |
 | _Your next build_ | _Add it here_ | 🧪 Idea |
 
 ## 📊 GitHub Stats

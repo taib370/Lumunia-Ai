@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumunia | Minecraft server launcher</title>
+<meta name="description" content="Lumunia is a Minecraft server launcher. Create, run and share your own server in a few clicks. Coming soon.">
+<link rel="shortcut icon" href="images/lumunia-logo.ico" type="image/x-icon">
+<style>
+:root{--bg:#0D0B14;--surface:#161224;--raised:#1F1833;--line:#2E2350;--text:#F5F3FF;--muted:#A79BC7;--violet:#A855F7;--deep:#6D28D9;--soft:#C084FC}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--soft);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(13,11,20,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;height:66px}
+.logo{height:34px;width:auto}
+.links{display:flex;gap:4px;margin:0 auto 0 10px}
+.links a,.links button{padding:8px 12px;border-radius:10px;color:var(--muted)}
+.links a:hover,.links button:hover{background:var(--raised);color:var(--text)}
+.pill{padding:6px 12px;border-radius:99px;background:var(--raised);border:1px solid var(--line);font-size:14px;color:var(--muted)}
+.pentad{display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;font-weight:700;background:linear-gradient(135deg,var(--violet),var(--deep));box-shadow:0 0 0 1px rgba(255,255,255,.14),0 6px 24px rgba(124,58,237,.45)}
+.pentad img{width:18px;height:18px}
+.signout{color:var(--muted);font-size:14px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:72px 0 48px}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.1;letter-spacing:-1px;max-width:15em}
+.hero p{color:var(--muted);font-size:18px;margin:18px 0 28px;max-width:34em}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 20px;border-radius:12px;font-weight:700}
+.btn.main{background:var(--violet);color:#14101F}
+.btn.alt{background:var(--raised);border:1px solid var(--line)}
+.btn:hover{filter:brightness(1.12)}
+.btn:disabled{opacity:.6;cursor:wait}
+.chip{font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;background:rgba(168,85,247,.2);color:var(--soft)}
+.btn.main .chip{background:rgba(20,16,31,.2);color:#14101F}
+.art{filter:drop-shadow(0 20px 50px rgba(124,58,237,.35))}
+@media(prefers-reduced-motion:no-preference){.art{animation:float 6s ease-in-out infinite}}
+@keyframes float{50%{transform:translateY(-10px)}}
+
+/* sections */
+section{padding:40px 0}
+h2{font-size:28px;letter-spacing:-.5px}
+.sub{color:var(--muted);margin:6px 0 24px;max-width:46em}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{display:flex;gap:14px;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:16px;text-align:left;width:100%}
+.card:hover{border-color:var(--deep)}
+.tile{flex:none;width:52px;height:52px;border-radius:12px;background:var(--raised);display:grid;place-items:center}
+.tile img{width:28px;height:28px}
+.card h3{font-size:17px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.card p{color:var(--muted);font-size:15px;margin-top:4px}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.plan{display:flex;flex-direction:column;gap:14px;padding:24px;background:var(--surface);border:1px solid var(--line);border-radius:22px}
+.plan.hot{background:linear-gradient(180deg,#241747,var(--surface));border-color:var(--violet);box-shadow:0 12px 40px rgba(124,58,237,.25)}
+.plan h3{font-size:22px}
+.price{color:var(--muted);margin-top:-8px}
+.plan ul{list-style:none;padding:0;display:grid;gap:8px;flex:1;align-content:start}
+.plan li{padding-left:24px;position:relative;font-size:15px}
+.plan li::before{content:"";position:absolute;left:2px;top:.5em;width:10px;height:6px;border-left:2px solid var(--soft);border-bottom:2px solid var(--soft);transform:rotate(-45deg)}
+.note{color:#86EFAC;font-size:14px;min-height:20px}
+
+footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0;color:var(--muted);font-size:14px}
+
+/* pentad window + toast */
+.overlay{position:fixed;inset:0;display:none;place-items:center;padding:20px;background:rgba(5,3,10,.7);backdrop-filter:blur(4px);z-index:20}
+.overlay.open{display:grid}
+.modal{width:100%;max-width:440px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.head{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.badge{flex:none;width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--violet),var(--deep));display:grid;place-items:center}
+.badge img{width:26px;height:26px}
+.modal p{color:var(--muted);font-size:15px}
+.modal input{width:100%;margin:16px 0 10px;padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--raised);color:var(--text);font-size:16px}
+.modal input:focus{outline:none;border-color:var(--violet);box-shadow:0 0 0 3px rgba(168,85,247,.35)}
+.msg{min-height:22px;font-size:14px;margin-bottom:12px;color:var(--muted)}
+.msg.err{color:#F87171}.msg.ok{color:#86EFAC}
+.row{display:flex;gap:10px;justify-content:flex-end}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--raised);border:1px solid var(--line);padding:10px 16px;border-radius:12px;transition:.2s;pointer-events:none;z-index:30}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:40px}.art{max-width:360px;margin:0 auto}}
+@media(max-width:760px){.links,.signout{display:none}.bar{justify-content:space-between}}
+@media(max-width:520px){.pill{display:none}.logo{height:28px}.pentad{padding:8px 12px;font-size:14px}h2{font-size:24px}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a href="homepage.html" aria-label="Lumunia home"><img class="logo" src="images/svg/lumunia-logo.svg" alt="Lumunia Ai"></a>
+  <nav class="links">
+    <button onclick="soon()">Servers</button>
+    <button onclick="soon()">Modpacks</button>
+    <a href="#plans">Plans</a>
+    <button onclick="soon()">Docs</button>
+  </nav>
+  <span class="pill" id="planPill">Free plan</span>
+  <button class="pentad" onclick="openPentad()"><img src="images/svg/pentad-icon.svg" alt=""><span>For Pentad user</span></button>
+  <a class="signout" href="index.html">Sign out</a>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Run your own Minecraft server without touching a terminal</h1>
+      <p>Lumunia launches, updates and backs up your server for you. Pick a version or a modpack, press start, and invite your friends.</p>
+      <div class="cta">
+        <button class="btn main" onclick="soon()">Create a server <span class="chip">Coming soon</span></button>
+        <button class="btn alt" onclick="soon()">Browse modpacks <span class="chip">Coming soon</span></button>
+      </div>
+    </div>
+    <img class="art" src="images/svg/lumunia-hero.svg" alt="A purple cube floating above a stack of servers">
+  </div>
+
+  <section>
+    <h2>What you can do with Lumunia</h2>
+    <p class="sub">Everything here is coming soon.</p>
+    <div class="feat">
+      <button class="card" onclick="soon()"><span class="tile"><img src="images/svg/icon-launch.svg" alt=""></span><span><h3>Launch in one click <span class="chip">Coming soon</span></h3><p>Pick a Minecraft version and start your server in seconds.</p></span></button>
+      <button class="card" onclick="soon()"><span class="tile"><img src="images/svg/icon-modpack.svg" alt=""></span><span><h3>Mods and modpacks <span class="chip">Coming soon</span></h3><p>Install and update mods without copying files by hand.</p></span></button>
+      <button class="card" onclick="soon()"><span class="tile"><img src="images/svg/icon-backup.svg" alt=""></span><span><h3>Automatic backups <span class="chip">Coming soon</span></h3><p>Go back to an earlier save when a world breaks.</p></span></button>
+      <button class="card" onclick="soon()"><span class="tile"><img src="images/svg/icon-friends.svg" alt=""></span><span><h3>Play with friends <span class="chip">Coming soon</span></h3><p>Share one address and choose who can join.</p></span></button>
+    </div>
+  </section>
+
+  <section id="plans">
+    <h2>Plans</h2>
+    <p class="sub">Prices are coming soon, and the features below may change. Pentad users can already claim 1 month of Plus.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3><div class="price">Free forever</div>
+        <ul><li>1 server</li><li>Up to 10 players</li><li>2 GB RAM</li><li>Community modpacks</li></ul>
+        <button class="btn alt" onclick="soon()">Coming soon</button>
+      </div>
+      <div class="plan hot">
+        <h3>Plus <span class="chip">1 month free for Pentad users</span></h3><div class="price">Price coming soon</div>
+        <ul><li>3 servers</li><li>Up to 30 players</li><li>6 GB RAM</li><li>Automatic backups</li><li>Custom modpacks</li></ul>
+        <div class="note" id="plusNote"></div>
+        <button class="btn main" onclick="openPentad()">I have a Pentad code</button>
+      </div>
+      <div class="plan">
+        <h3>Max</h3><div class="price">Price coming soon</div>
+        <ul><li>10 servers</li><li>Up to 100 players</li><li>16 GB RAM</li><li>Daily backups and restore</li><li>Priority support</li></ul>
+        <button class="btn alt" onclick="soon()">Coming soon</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">&copy; 2026 Lumunia. Lumunia is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.</div></footer>
+
+<div class="overlay" id="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+  <form class="modal" onsubmit="redeem(event)">
+    <div class="head"><span class="badge"><img src="images/svg/pentad-icon.svg" alt=""></span><h2 id="mtitle">For Pentad users</h2></div>
+    <p>Open the Pentad desktop app, copy your code from the Desktop, and paste it here to get 1 month of Plus.</p>
+    <input id="code" type="text" placeholder="Paste your code" autocomplete="off" spellcheck="false" aria-label="Pentad code">
+    <div class="msg" id="msg" aria-live="polite"></div>
+    <div class="row">
+      <button type="button" class="btn alt" onclick="closePentad()">Cancel</button>
+      <button type="submit" class="btn main" id="redeemBtn">Redeem code</button>
+    </div>
+  </form>
+</div>
+<div id="toast" role="status"></div>
+
+<script>
+const DEMO_MODE = true      // true = the code is NOT checked by a server yet (see verifyPentadCode)
+const KEY = "lumunia_plus_until"
+const $ = id => document.getElementById(id)
+const fmt = t => new Date(t).toLocaleDateString(undefined, {day:"numeric", month:"long", year:"numeric"})
+
+/* small message at the bottom */
+function toast(text){
+    const t = $("toast"); t.textContent = text; t.classList.add("show")
+    clearTimeout(toast.id); toast.id = setTimeout(() => t.classList.remove("show"), 2200)
+}
+function soon(){ toast("Coming soon") }
+
+/* plus plan state (saved in this browser) */
+function plusUntil(){
+    try { const v = Number(localStorage.getItem(KEY)); return v > Date.now() ? v : 0 } catch(e){ return 0 }
+}
+function refreshPlan(){
+    const until = plusUntil()
+    $("planPill").textContent = until ? "Plus until " + fmt(until) : "Free plan"
+    $("plusNote").textContent = until ? "Your Plus is active until " + fmt(until) + "." : ""
+}
+
+/* pentad window */
+function openPentad(){
+    $("msg").textContent = ""; $("msg").className = "msg"
+    $("modal").classList.add("open"); $("code").focus()
+}
+function closePentad(){ $("modal").classList.remove("open") }
+document.addEventListener("keydown", e => { if (e.key === "Escape") closePentad() })
+$("modal").addEventListener("click", e => { if (e.target === $("modal")) closePentad() })
+
+/* asks "is this code real?" */
+async function verifyPentadCode(code){
+    if (!/^[A-Za-z0-9-]{8,64}$/.test(code))
+        return { ok:false, text:"This code doesn't look right. Copy it again from the Pentad desktop app." }
+    if (DEMO_MODE) return { ok:true }
+    /* REAL VERSION: send the code to your server. The server checks it and answers yes or no.
+    const r = await fetch("https://YOUR-API/pentad/redeem", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({code})})
+    return await r.json()      // { ok:true }  or  { ok:false, text:"..." }  */
+    return { ok:false, text:"Redeeming is not connected yet." }
+}
+
+/* runs when he clicks "Redeem code" or presses Enter */
+async function redeem(e){
+    e.preventDefault()
+    const msg = $("msg"), btn = $("redeemBtn"), until = plusUntil()
+    if (until){ msg.className = "msg ok"; msg.textContent = "You already have Plus until " + fmt(until) + "."; return }
+    btn.disabled = true; msg.className = "msg"; msg.textContent = "Checking your code..."
+    const res = await verifyPentadCode($("code").value.trim())
+    btn.disabled = false
+    if (!res.ok){ msg.className = "msg err"; msg.textContent = res.text; return }
+    try { localStorage.setItem(KEY, String(Date.now() + 30*24*60*60*1000)) } catch(err){}
+    refreshPlan()
+    const u = plusUntil()
+    msg.className = u ? "msg ok" : "msg err"
+    msg.textContent = u ? "Done! You now have 1 month of Plus, until " + fmt(u) + "." : "Your browser blocked saving. Allow site storage and try again."
+    $("code").value = ""
+}
+refreshPlan()
+</script>
+</body>
+</html>
