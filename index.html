@@ -13,7 +13,7 @@
         display: flex;
         justify-content: center;
         align-items: center;
-        height: 90dvh;
+        min-height: 90dvh;
         transition: 0.15s ease 0.15s;
         }
         form{
@@ -199,10 +199,103 @@
             height: 28px;
             display: block;
         }
+
+        /* =========================================================
+           RESPONSIVE
+           ========================================================= */
+
+        /* the image keeps its shape when the box changes size */
+        .cadr{
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* big laptops: less space between the form and the image */
+        @media (max-width: 1500px){
+            form{
+                margin-right: 100px;
+            }
+        }
+        @media (max-width: 1250px){
+            form{
+                margin-right: 30px;
+            }
+        }
+
+        /* tablets: image goes UNDER the form, the 1 2 3 buttons go horizontal */
+        @media (max-width: 1150px){
+            body{
+                flex-direction: column;
+                padding: 30px 0;
+            }
+            form{
+                margin-right: 0;
+                width: 100%;
+                max-width: 510px;
+                box-sizing: border-box;
+            }
+            .cadr{
+                box-sizing: border-box;
+                width: min(510px, 90vw);
+                height: auto;
+                aspect-ratio: 510 / 600;
+                margin-top: 30px;
+            }
+            .parent{
+                display: flex;
+                align-items: center;
+                gap: 20px;
+                width: fit-content;
+                height: auto;
+                margin: 20px auto 0;
+                padding: 8px 12px;
+            }
+            .item1, .item2, .item3{
+                margin-bottom: 0;
+            }
+        }
+
+        /* phones: NO image preview, only the form */
+        @media (max-width: 600px){
+            .cadr, .parent{
+                display: none;
+            }
+            body{
+                padding: 15px 0;
+            }
+            form{
+                padding: 30px 20px;
+                border-radius: 30px;
+                grid-template-columns: minmax(0, 1fr);
+            }
+            .logo{
+                width: 150px;
+            }
+            input{
+                font-size: 16px;      /* stops the iPhone zoom when you tap the input */
+            }
+            .continue{
+                padding: 20px;
+            }
+        }
+
+        /* very small phones */
+        @media (max-width: 360px){
+            form{
+                padding: 25px 15px;
+            }
+        }
+
+        /* phone turned sideways: no image either */
+        @media (max-height: 500px) and (max-width: 950px){
+            .cadr, .parent{
+                display: none;
+            }
+        }
 </style>
 <body>
     <form id="form" onsubmit="event.preventDefault(); continueEmail()">
-        <img class="logo" src="images/svg/nova-ai-logo-transparent.svg" alt="Nova Ai">
+        <img class="logo" src="images/svg/nova-ai-logo-transparent.svg" alt="Lumunia Ai">
         <button type="button" class="google" onclick="google()"id="btn"><img class="icon" src="images/svg/google.svg" alt="">login with google</button>
         <br>
         <label class="label1" id="label1">Not available</label>

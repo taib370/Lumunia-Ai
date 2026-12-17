@@ -52,13 +52,15 @@ My first Lumunia Ai build: a clean login page with a purple brand identity, a da
 - ✅ Dark / Light theme switch (sun | moon) with a custom Lumunia purple dark palette
 - ✅ Image side with 3 switchable panels: **Brand**, **Automate**, **Create**
 - ✅ Enter key works as well as the Continue button
+- ✅ Responsive on every screen: tablets show the image under the form, phones show only the form (no image preview)
+- ✅ After a valid email you are sent to `homepage.html`
 
 **Roadmap**
 
 - [ ] Remember the chosen theme (localStorage)
 - [ ] Real email login with a confirmation email
 - [ ] Working Google and Apple login
-- [ ] Mobile layout (responsive)
+- [x] Mobile layout (responsive)
 - [ ] Switch panels automatically with a slideshow
 
 | Project | What it is | Status |

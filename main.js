@@ -161,3 +161,12 @@ function checkEmail(){
     label3.style.display = (value !== "" && !ok) ? "block" : "none"
 }
 checkEmail()   // start with the button disabled
+
+/* ---------- GO TO THE HOMEPAGE ---------- */
+
+/* runs when you click "Continue with email" or press Enter */
+function continueEmail(){
+    const value = inpt.value.trim()
+    if (!isRealEmail(value)) return            // not a real email = stay on this page
+    window.location.href = "homepage.html"     // teleport to the homepage
+}
