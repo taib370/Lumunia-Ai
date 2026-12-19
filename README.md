@@ -9,7 +9,7 @@
 
 <br/>
 
-![Profile views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=a855f7&style=for-the-badge&label=VIEWS)
+![Profile views](https://komarev.com/ghpvc/?username=Calculator10&color=a855f7&style=for-the-badge&label=VIEWS)
 ![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&color=7c3aed&labelColor=0d0b14)
 ![Stars](https://img.shields.io/github/stars/YOUR_USERNAME?style=for-the-badge&color=a855f7&labelColor=0d0b14)
 
