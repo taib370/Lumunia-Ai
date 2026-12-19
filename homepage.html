@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lumunia | Minecraft server launcher</title>
-<meta name="description" content="Lumunia is a Minecraft server launcher. Create, run and share your own server in a few clicks. Coming soon.">
+<title>Lumunia | Skins and modpacks for Minecraft</title>
+<meta name="description" content="Lumunia is a light Windows app to design Minecraft skins in 3D, grab ready-made skins and build modpacks. Free download.">
 <link rel="shortcut icon" href="images/lumunia-logo.ico" type="image/x-icon">
 <style>
 :root{--bg:#0D0B14;--surface:#161224;--raised:#1F1833;--line:#2E2350;--text:#F5F3FF;--muted:#A79BC7;--violet:#A855F7;--deep:#6D28D9;--soft:#C084FC}
@@ -89,14 +89,21 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0;color:var
 @media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:40px}.art{max-width:360px;margin:0 auto}}
 @media(max-width:760px){.links,.signout{display:none}.bar{justify-content:space-between}}
 @media(max-width:520px){.pill{display:none}.logo{height:28px}.pentad{padding:8px 12px;font-size:14px}h2{font-size:24px}}
+
+.download{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;padding:28px;background:linear-gradient(180deg,#241747,var(--surface));border:1px solid var(--violet);border-radius:22px;box-shadow:0 12px 40px rgba(124,58,237,.25)}
+.download h2{margin-bottom:6px}
+.download .meta{color:var(--muted);font-size:14px;margin-top:8px}
+.btn.big{padding:16px 28px;font-size:18px}
+.tip{margin-top:14px;padding:10px 14px;border-radius:12px;background:var(--raised);border:1px solid var(--line);color:var(--muted);font-size:14px;max-width:46em}
+@media(max-width:760px){.download{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><div class="wrap bar">
   <a href="homepage.html" aria-label="Lumunia home"><img class="logo" src="images/svg/lumunia-logo.svg" alt="Lumunia Ai"></a>
   <nav class="links">
-    <button onclick="soon()">Servers</button>
-    <button onclick="soon()">Modpacks</button>
+    <a href="#download">Download</a>
+    <a href="#features">Features</a>
     <a href="#plans">Plans</a>
     <button onclick="soon()">Docs</button>
   </nav>
@@ -108,24 +115,36 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0;color:var
 <main class="wrap">
   <div class="hero">
     <div>
-      <h1>Run your own Minecraft server without touching a terminal</h1>
-      <p>Lumunia launches, updates and backs up your server for you. Pick a version or a modpack, press start, and invite your friends.</p>
+      <h1>Design Minecraft skins and build modpacks, right on your PC</h1>
+      <p>Lumunia is a light Windows app. Draw a skin and spin it in 3D, grab one of 6,000 ready-made skins, or drop your mods in and export a modpack.</p>
       <div class="cta">
-        <button class="btn main" onclick="soon()">Create a server <span class="chip">Coming soon</span></button>
-        <button class="btn alt" onclick="soon()">Browse modpacks <span class="chip">Coming soon</span></button>
+        <a class="btn main big" id="dlHero" href="#download">Download for Windows</a>
+        <a class="btn alt big" href="#features">See what is inside</a>
       </div>
     </div>
-    <img class="art" src="images/svg/lumunia-hero.svg" alt="A purple cube floating above a stack of servers">
+    <img class="art" src="images/svg/lumunia-hero.svg" alt="The purple Lumunia cube">
   </div>
 
-  <section>
+  <section id="download">
+    <div class="download">
+      <div>
+        <h2>Download Lumunia</h2>
+        <p class="sub" style="margin:0">Free for Windows 10 and 11. It also runs on older PCs. The Linux version is coming soon.</p>
+        <div class="meta" id="dlInfo">Looking for the latest version...</div>
+        <div class="tip">Windows may show a blue "Windows protected your PC" screen the first time. Click More info, then Run anyway. It appears because the app is new and not signed yet.</div>
+      </div>
+      <a class="btn main big" id="dlMain" href="#download">Download for Windows</a>
+    </div>
+  </section>
+
+  <section id="features">
     <h2>What you can do with Lumunia</h2>
-    <p class="sub">Everything here is coming soon.</p>
+    <p class="sub">Four tools, all on your own PC.</p>
     <div class="feat">
-      <button class="card" onclick="soon()"><span class="tile"><img src="images/svg/icon-launch.svg" alt=""></span><span><h3>Launch in one click <span class="chip">Coming soon</span></h3><p>Pick a Minecraft version and start your server in seconds.</p></span></button>
-      <button class="card" onclick="soon()"><span class="tile"><img src="images/svg/icon-modpack.svg" alt=""></span><span><h3>Mods and modpacks <span class="chip">Coming soon</span></h3><p>Install and update mods without copying files by hand.</p></span></button>
-      <button class="card" onclick="soon()"><span class="tile"><img src="images/svg/icon-backup.svg" alt=""></span><span><h3>Automatic backups <span class="chip">Coming soon</span></h3><p>Go back to an earlier save when a world breaks.</p></span></button>
-      <button class="card" onclick="soon()"><span class="tile"><img src="images/svg/icon-friends.svg" alt=""></span><span><h3>Play with friends <span class="chip">Coming soon</span></h3><p>Share one address and choose who can join.</p></span></button>
+      <div class="card"><span class="tile"><img src="images/svg/icon-launch.svg" alt=""></span><span><h3>Skin Wardrobe</h3><p>Draw with pencil, fill and shading tools, and check your skin in 3D.</p></span></div>
+      <div class="card"><span class="tile"><img src="images/svg/icon-friends.svg" alt=""></span><span><h3>Skin Library</h3><p>6,000 ready-made skins, any player's skin by name, and a shared online library.</p></span></div>
+      <div class="card"><span class="tile"><img src="images/svg/icon-modpack.svg" alt=""></span><span><h3>Modpack Builder</h3><p>Drag in your mods and export a .mrpack file.</p></span></div>
+      <div class="card"><span class="tile"><img src="images/svg/icon-backup.svg" alt=""></span><span><h3>Light and private</h3><p>Made for old PCs. Everything stays on your computer.</p></span></div>
     </div>
   </section>
 
@@ -229,6 +248,28 @@ async function redeem(e){
     $("code").value = ""
 }
 refreshPlan()
+
+/* download button: reads the latest release of the GitHub repo */
+const REPO = "taib370/Lumunia-Ai"
+async function setupDownload(){
+    const links = [$("dlHero"), $("dlMain")]
+    const page = "https://github.com/" + REPO + "/releases/latest"
+    links.forEach(a => a.href = page)          // this link works even if the code below fails
+    try {
+        const r = await fetch("https://api.github.com/repos/" + REPO + "/releases/latest")
+        if (!r.ok) throw new Error("no release yet")
+        const rel = await r.json()
+        const asset = (rel.assets || []).find(a => /setup.*\.exe$/i.test(a.name))
+        if (!asset) throw new Error("no installer")
+        links.forEach(a => a.href = asset.browser_download_url)
+        const mb = Math.round(asset.size / 1048576)
+        const date = new Date(rel.published_at).toLocaleDateString(undefined, {day:"numeric", month:"long", year:"numeric"})
+        $("dlInfo").textContent = "Version " + rel.tag_name + ", " + mb + " MB, released " + date
+    } catch(e){
+        $("dlInfo").textContent = "The first installer is on its way. Check back soon."
+    }
+}
+setupDownload()
 </script>
 </body>
 </html>
